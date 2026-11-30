@@ -4,6 +4,8 @@ Each release has a section. The newest release is first.
 
 ## Unreleased
 
+- `reports/m8-coverage.md` gives the measure at the end of M8: C-E3 is 100% for the whole library, and so is the curated part. `records/coverage.json` and `records/modules.json` have the new numbers.
+
 ## v0.8.13 - 2026-11-30
 
 ## v0.8.12 - 2026-11-30
